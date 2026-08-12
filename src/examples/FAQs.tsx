@@ -11,6 +11,7 @@ export function FAQs() {
       <Flex container direction="column" alignSecondary="stretch" gap={flexGap}>
         <TextContentHeading
           align="center"
+          headingElementType="h2"
           heading="Frequently Asked Questions"
           subheading="Find answers to common questions about Simple Design System"
         />

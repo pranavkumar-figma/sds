@@ -31,7 +31,7 @@ export function ProductDetails() {
         <FlexItem size="half">
           <Flex direction="column" gap="400" alignSecondary="stretch">
             <Flex alignSecondary="center" gap="200">
-              <TextHeading>Ergonomic Office Chair </TextHeading>
+              <TextHeading elementType="h2">Ergonomic Office Chair </TextHeading>
               <Tag variant="secondary" scheme="positive" className="promo-tag">
                 30% Off
               </Tag>

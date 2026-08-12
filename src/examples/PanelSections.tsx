@@ -34,6 +34,7 @@ export function PanelSections() {
           <FlexItem size="half">
             <Flex direction="column" gap="600">
               <TextContentHeading
+                headingElementType="h2"
                 heading="Explore Nature"
                 subheading="Discover the outdoors"
               />
@@ -57,6 +58,7 @@ export function PanelSections() {
           <FlexItem size="half">
             <Flex direction="column" gap="600">
               <TextContentHeading
+                headingElementType="h2"
                 heading="Urban Escapes"
                 subheading="City adventures await"
               />
@@ -102,7 +104,11 @@ export function PanelSections() {
         variant="image"
         src="https://picsum.photos/seed/hero/1200/900"
       >
-        <TextContentTitle align="center" title="Join us today." />
+        <TextContentTitle
+          align="center"
+          titleElementType="h2"
+          title="Join us today."
+        />
       </Hero>
     </>
   );

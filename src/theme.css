@@ -209,7 +209,7 @@
   --sds-color-text-danger-tertiary: var(--sds-color-red-500);
   --sds-color-text-default-default: var(--sds-color-gray-900);
   --sds-color-text-default-secondary: var(--sds-color-gray-500);
-  --sds-color-text-default-tertiary: var(--sds-color-gray-400);
+  --sds-color-text-default-tertiary: var(--sds-color-gray-500);
   --sds-color-text-disabled-default: var(--sds-color-brand-400);
   --sds-color-text-disabled-on-disabled: var(--sds-color-brand-400);
   --sds-color-text-neutral-default: var(--sds-color-slate-900);
