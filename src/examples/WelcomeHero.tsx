@@ -19,6 +19,7 @@ export function WelcomeHero() {
         type="third"
       >
         <TextContentTitle
+          className="welcome-hero-title"
           align="center"
           title="Welcome Home"
           subtitle={<>We're happy to have&nbsp;you.</>}

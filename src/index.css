@@ -81,3 +81,7 @@ h6,
 p {
   margin: 0;
 }
+
+.welcome-hero-title .text-title-hero {
+  font-weight: 900;
+}
