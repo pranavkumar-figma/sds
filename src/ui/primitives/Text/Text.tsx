@@ -341,12 +341,14 @@ export function TextLinkList({ className, ...props }: TextLinkListProps) {
 export type TextContentHeadingProps = ComponentPropsWithoutRef<"div"> & {
   align?: "start" | "center";
   heading: string;
+  headingElementType?: TextHeadingProps["elementType"];
   subheading?: string;
 };
 export function TextContentHeading({
   align = "start",
   className,
   heading,
+  headingElementType,
   subheading,
   ...props
 }: TextContentHeadingProps) {
@@ -357,7 +359,7 @@ export function TextContentHeading({
   );
   return (
     <Flex direction="column" gap="200" className={classNames} {...props}>
-      <TextHeading>{heading}</TextHeading>
+      <TextHeading elementType={headingElementType}>{heading}</TextHeading>
       {subheading && <TextSubheading>{subheading}</TextSubheading>}
     </Flex>
   );
@@ -366,12 +368,14 @@ export function TextContentHeading({
 export type TextContentTitleProps = ComponentPropsWithoutRef<"div"> & {
   align?: "start" | "center";
   title: ReactNode;
+  titleElementType?: TextTitleHeroProps["elementType"];
   subtitle?: ReactNode;
 };
 export function TextContentTitle({
   align = "start",
   className,
   title,
+  titleElementType,
   subtitle,
   ...props
 }: TextContentTitleProps) {
@@ -380,9 +384,19 @@ export function TextContentTitle({
   return (
     <Flex direction="column" gap="200" className={classNames} {...props}>
       {isMobile ? (
-        <TextTitlePage className={`text-align-${align}`}>{title}</TextTitlePage>
+        <TextTitlePage
+          elementType={titleElementType}
+          className={`text-align-${align}`}
+        >
+          {title}
+        </TextTitlePage>
       ) : (
-        <TextTitleHero className={`text-align-${align}`}>{title}</TextTitleHero>
+        <TextTitleHero
+          elementType={titleElementType}
+          className={`text-align-${align}`}
+        >
+          {title}
+        </TextTitleHero>
       )}
 
       {subtitle && (
